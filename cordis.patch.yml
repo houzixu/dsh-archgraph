@@ -1,0 +1,8 @@
+# Architecture wiring bundle: the node half reads a repository and derives its
+# architecture; the `dsh.client` declaration loads the browser half (one page
+# that draws the derived graph and each wire's state).
+- insert:
+    - id: archgraph
+      name: 'dsh-archgraph'
+      config:
+        repoPath: ''

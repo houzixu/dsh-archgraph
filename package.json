@@ -1,0 +1,54 @@
+{
+  "name": "dsh-archgraph",
+  "version": "0.1.0",
+  "description": "Derive a repository's architecture and the wiring between its components from the code, judge every wire (connected / broken / unproduced), and report a project-level verdict. DSH plugin, browser panel + Markdown report.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houzixu/dsh-archgraph.git"
+  },
+  "homepage": "https://github.com/houzixu/dsh-archgraph#readme",
+  "bugs": {
+    "url": "https://github.com/houzixu/dsh-archgraph/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "architecture",
+    "dependency-graph",
+    "code-analysis",
+    "static-analysis"
+  ],
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test/e2e.mjs"
+  },
+  "files": [
+    "client.js",
+    "cordis.patch.yml",
+    "docs/*.md",
+    "icon.svg",
+    "index.js",
+    "locale",
+    "scan.mjs",
+    "test"
+  ],
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.3 <0.3.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

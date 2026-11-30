@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "架构接线",
+    "description": "从一个本地仓库的代码推导它的架构：有哪些组件、组件之间应有哪条接线、每条接线现在通没通。只读，不改动仓库。",
+    "detail": "docs/DETAIL.md"
+  },
+  "empty": {
+    "none": "这个目录下没有找到组件：没有 package.json，也没有 index.html。填仓库根目录再试。",
+    "noWires": "这个仓库没有可识别的契约表，产物接线为空；勾选 import 依赖看静态依赖。"
+  }
+}

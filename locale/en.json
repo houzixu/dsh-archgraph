@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Architecture wiring",
+    "description": "Derives a repository's architecture from its code: which components exist, which wires should run between them, and whether each wire is connected. Read only.",
+    "detail": "docs/DETAIL.md"
+  },
+  "empty": {
+    "none": "No components found here: no package.json and no index.html. Try the repository root.",
+    "noWires": "No recognizable contract table in this repo, so artifact wires are empty; turn on import edges to see static dependencies."
+  }
+}
