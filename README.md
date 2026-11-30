@@ -6,7 +6,7 @@ DeepSeek Harness 插件：从一个仓库的代码里**推导**它的架构组�
 
 > Architecture wiring for DSH: derive a repository's components and the wires they are supposed to have, then judge each wire — connected, broken, or never produced — and report a project-level verdict.
 
-![Coslide 的架构接线](docs/preview-coslide.png)
+![Coslide 的架构接线](docs/previews/coslide.jpg)
 
 ## 它回答什么问题
 

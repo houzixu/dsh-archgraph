@@ -38,7 +38,7 @@ node dsh-archgraph/test/e2e.mjs
 
 `test/make-project.mjs` 只是那个生成器，想手工拿到样例仓库也可以直接调用它。
 
-![生成出来的样例仓库](preview-orbit.png)
+![生成出来的样例仓库](previews/orbit.jpg)
 
 ## 打开面板不该先看到错误
 
@@ -53,19 +53,19 @@ node dsh-archgraph/test/e2e.mjs
 - 面板：状态胶囊显示「读不了」，画布上写「这个仓库没有 JS/TS 源码，本插件只解析 JS/TS」，下面一行列出实际发现（`Python 2, Go 1`）。
 - 报告：结论段和「项目状态」段都写明发现的语言和文件数。
 
-![读不了的仓库](preview-unsupported.png)
+![读不了的仓库](previews/unsupported.jpg)
 
 ## 组件一多就靠过滤
 
 顶部输入框按 id 或包名过滤：匹配的组件保持原样，其余淡到 30%，只连着匹配组件的连线仍然可见——所以「这个模块还接了谁」不会被一起冲掉。没有命中时画布上直接给一行提示，而不是留一片空白。
 
-![过滤 publish](preview-filter.png)
+![过滤 publish](previews/filter.jpg)
 
 ## 断点直接给到行
 
 每条产物接线都带「在哪读的、在哪写的」，面板右栏在接线行右侧显示 `路径:行`，报告里是一列「位置」。所以一条 `broken` 不是抽象结论，而是 `apps/api/server.mjs:20` 读了 `live`、`apps/api/server.mjs:14` 写了它，中间断了——直接对照改。
 
-![断点定位](preview-wires.png)
+![断点定位](previews/wires.jpg)
 
 ## 「下一步」不是复述问题
 
@@ -106,7 +106,7 @@ node dsh-archgraph/test/e2e.mjs
 
 产物接线的判定看编排器里的读写：`requireLatest(…)` / `latest(…)` 取到某个类型算「读」，`type: TYPE.x` 落盘算「写」。类型既可以写成字符串字面量，也可以写成 `TYPE.KEY`，两种都认。读到的值传给下游函数算已接；只打日志、只做 `Object.keys` 之类的收集不算传下游（否则日志会把断线刷成通的）。
 
-![四条产物接线](preview-wires.png)
+![四条产物接线](previews/wires.jpg)
 
 ## 导出报告
 
