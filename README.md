@@ -33,13 +33,16 @@ DeepSeek Harness 插件：从一个仓库的代码里**推导**它的架构组�
 ## 安装
 
 ```bash
-# 本地 tarball（从 Release 下载）
-plugin_manager install_bundle target=/path/to/dsh-archgraph-0.1.0.tgz
+# 直接从 Release 安装（推荐）
+plugin_manager install_bundle \
+  target=https://github.com/houzixu/dsh-archgraph/releases/download/v0.1.0/dsh-archgraph-0.1.0.tgz
 
-# 或者直接指向 clone 下来的目录
+# 或者 clone 后指向目录（改代码时用这个）
 git clone https://github.com/houzixu/dsh-archgraph.git
-plugin_manager install_bundle target=/path/to/dsh-archgraph
+plugin_manager install_bundle target=./dsh-archgraph
 ```
+
+下载 tgz 时如果卡在 `UND_ERR_CONNECT_TIMEOUT`，重试一次即可（本机到 GitHub 的直连会偶发超时）。
 
 npm 包尚未发布。
 
